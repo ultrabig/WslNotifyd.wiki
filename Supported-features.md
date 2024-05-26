@@ -1,8 +1,8 @@
 - Normal notification
     ```sh
-    notify-send 'Hello World!'
+    notify-send 'Hello' 'World!'
     ```
-    ![hello-world](https://github.com/ultrabig/WslNotifyd/assets/161245554/54f6f851-27fa-49e2-a8e9-d8d61167a180)
+    ![hello-world](https://github.com/ultrabig/WslNotifyd/assets/161245554/6363a0f1-368b-4f8f-bf9d-2bba14324ec5)
 - Wait dismiss/action
     ```sh
     notify-send -w foo
@@ -51,9 +51,9 @@
     ```
 - Add an inline reply textbox (non-standard KDE feature)
     ```sh
-    notify-send -A inline-reply='Reply' foo
+    notify-send -h 'string:x-kde-reply-placeholder-text:AAA' -A inline-reply='Reply' foo
     ```
-    ![inline-reply](https://github.com/ultrabig/WslNotifyd/assets/161245554/9ade7786-706d-44cc-884a-68d21ed716cf)
+    ![inline-reply](https://github.com/ultrabig/WslNotifyd/assets/161245554/a803edd2-2562-4ec7-877e-3965a52ee4c4)
 
     Use the following script to monitor replies.
     ```sh
