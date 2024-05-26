@@ -1,7 +1,6 @@
-# Supported features
 - Normal notification
     ```sh
-    notify-send 'Hello world!'
+    notify-send 'Hello World!'
     ```
     ![hello-world](https://github.com/ultrabig/WslNotifyd/assets/161245554/54f6f851-27fa-49e2-a8e9-d8d61167a180)
 - Wait dismiss/action
